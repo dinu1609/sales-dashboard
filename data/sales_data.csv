@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Product,Quantity,Unit_Price,Total_Sales,Region,Customer_Type,Payment_Method
+ORD0001,2025-05-21,Laptop,1,55000,55000,North,Retail,Card
+ORD0002,2025-02-14,Laptop,5,55000,275000,West,Retail,UPI
+ORD0003,2025-04-30,Laptop,2,55000,110000,South,Wholesale,Card
+ORD0004,2025-04-23,Monitor,4,12000,48000,West,Wholesale,Cash
+ORD0005,2025-12-24,Laptop,2,55000,110000,West,Corporate,Cash
+ORD0006,2025-06-22,Mobile,2,25000,50000,South,Retail,Net Banking
+ORD0007,2025-06-26,Laptop,3,55000,165000,East,Retail,Net Banking
+ORD0008,2025-07-13,Monitor,1,12000,12000,South,Wholesale,Cash
+ORD0009,2025-10-23,Monitor,3,12000,36000,North,Wholesale,UPI
+ORD0010,2025-05-29,Laptop,2,55000,110000,South,Retail,UPI
+ORD0011,2025-08-21,Keyboard,3,1500,4500,East,Retail,Cash
+ORD0012,2025-12-10,Headphones,2,2000,4000,East,Wholesale,UPI
+ORD0013,2025-10-01,Monitor,2,12000,24000,North,Retail,Net Banking
+ORD0014,2025-11-24,Keyboard,3,1500,4500,North,Wholesale,Cash
+ORD0015,2025-01-17,Laptop,2,55000,110000,East,Corporate,Cash
+ORD0016,2025-10-18,Laptop,2,55000,110000,East,Retail,Net Banking
+ORD0017,2025-03-15,Keyboard,4,1500,6000,East,Retail,Card
+ORD0018,2025-05-15,Monitor,5,12000,60000,West,Wholesale,Net Banking
+ORD0019,2025-03-12,Headphones,2,2000,4000,West,Retail,UPI
+ORD0020,2025-11-18,Laptop,2,55000,110000,North,Wholesale,Net Banking
+ORD0021,2025-07-17,Monitor,1,12000,12000,West,Wholesale,Net Banking
+ORD0022,2025-10-11,Monitor,3,12000,36000,South,Wholesale,UPI
+ORD0023,2025-11-25,Monitor,3,12000,36000,East,Retail,Cash
+ORD0024,2025-08-21,Keyboard,2,1500,3000,South,Wholesale,Cash
+ORD0025,2025-09-17,Monitor,2,12000,24000,South,Wholesale,Cash
+ORD0026,2025-04-12,Monitor,5,12000,60000,North,Corporate,Card
+ORD0027,2025-01-01,Monitor,5,12000,60000,East,Corporate,UPI
+ORD0028,2025-06-07,Laptop,3,55000,165000,North,Retail,Card
+ORD0029,2025-02-13,Monitor,1,12000,12000,West,Retail,Card
+ORD0030,2025-10-09,Mobile,4,25000,100000,North,Corporate,Net Banking
+ORD0031,2025-12-20,Mobile,5,25000,125000,North,Wholesale,Cash
+ORD0032,2025-08-13,Keyboard,3,1500,4500,West,Retail,Card
+ORD0033,2025-06-23,Mobile,1,25000,25000,South,Wholesale,Card
+ORD0034,2025-01-04,Monitor,2,12000,24000,South,Wholesale,UPI
+ORD0035,2025-01-17,Mobile,1,25000,25000,East,Retail,Card
+ORD0036,2025-04-20,Headphones,4,2000,8000,North,Wholesale,Net Banking
+ORD0037,2025-07-28,Mobile,4,25000,100000,North,Retail,UPI
+ORD0038,2025-08-05,Keyboard,3,1500,4500,West,Corporate,UPI
+ORD0039,2025-07-26,Laptop,1,55000,55000,East,Retail,Card
+ORD0040,2025-10-02,Mobile,2,25000,50000,West,Retail,Net Banking
+ORD0041,2025-08-25,Mobile,3,25000,75000,North,Retail,Net Banking
+ORD0042,2025-01-26,Monitor,1,12000,12000,South,Retail,Card
+ORD0043,2025-09-06,Mobile,4,25000,100000,West,Retail,Net Banking
+ORD0044,2025-07-14,Laptop,2,55000,110000,South,Corporate,Cash
+ORD0045,2025-08-05,Keyboard,3,1500,4500,West,Retail,Card
+ORD0046,2025-01-30,Headphones,2,2000,4000,South,Wholesale,Cash
+ORD0047,2025-10-27,Laptop,1,55000,55000,West,Wholesale,Card
+ORD0048,2025-02-11,Laptop,5,55000,275000,North,Retail,UPI
+ORD0049,2025-03-03,Mobile,4,25000,100000,North,Wholesale,UPI
+ORD0050,2025-08-03,Monitor,1,12000,12000,East,Corporate,Card
+ORD0051,2025-05-16,Headphones,2,2000,4000,West,Retail,Cash
+ORD0052,2025-02-07,Keyboard,3,1500,4500,South,Corporate,UPI
+ORD0053,2025-04-20,Laptop,5,55000,275000,East,Retail,Cash
+ORD0054,2025-07-09,Laptop,2,55000,110000,East,Retail,Net Banking
+ORD0055,2025-11-10,Monitor,3,12000,36000,South,Wholesale,Cash
+ORD0056,2025-05-16,Laptop,2,55000,110000,South,Retail,Card
+ORD0057,2025-11-06,Headphones,3,2000,6000,North,Wholesale,Cash
+ORD0058,2025-09-16,Mobile,3,25000,75000,West,Corporate,UPI
+ORD0059,2025-05-22,Laptop,4,55000,220000,South,Retail,Cash
+ORD0060,2025-03-24,Mobile,3,25000,75000,West,Wholesale,Net Banking
+ORD0061,2025-02-27,Monitor,1,12000,12000,South,Wholesale,Card
+ORD0062,2025-07-09,Monitor,1,12000,12000,North,Corporate,Card
+ORD0063,2025-07-06,Laptop,3,55000,165000,South,Corporate,Card
+ORD0064,2025-07-01,Mobile,1,25000,25000,West,Wholesale,Card
+ORD0065,2025-04-01,Mobile,2,25000,50000,West,Retail,Card
+ORD0066,2025-12-09,Headphones,4,2000,8000,North,Corporate,Card
+ORD0067,2025-01-20,Laptop,4,55000,220000,West,Retail,Card
+ORD0068,2025-06-06,Keyboard,3,1500,4500,North,Retail,UPI
+ORD0069,2025-06-18,Mobile,4,25000,100000,East,Retail,Cash
+ORD0070,2025-07-24,Headphones,5,2000,10000,East,Retail,UPI
+ORD0071,2025-10-25,Headphones,2,2000,4000,East,Retail,UPI
+ORD0072,2025-06-26,Monitor,4,12000,48000,East,Corporate,UPI
+ORD0073,2025-04-08,Keyboard,5,1500,7500,East,Retail,Net Banking
+ORD0074,2025-10-03,Laptop,5,55000,275000,North,Corporate,Net Banking
+ORD0075,2025-11-16,Laptop,3,55000,165000,East,Wholesale,UPI
+ORD0076,2025-06-08,Headphones,5,2000,10000,West,Corporate,Net Banking
+ORD0077,2025-03-07,Headphones,5,2000,10000,North,Corporate,Net Banking
+ORD0078,2025-10-19,Mobile,5,25000,125000,East,Corporate,UPI
+ORD0079,2025-04-18,Headphones,3,2000,6000,West,Wholesale,Cash
+ORD0080,2025-08-15,Keyboard,4,1500,6000,North,Wholesale,Net Banking
+ORD0081,2025-05-26,Mobile,1,25000,25000,East,Retail,Card
+ORD0082,2025-04-12,Headphones,2,2000,4000,North,Retail,UPI
+ORD0083,2025-11-09,Mobile,4,25000,100000,South,Corporate,Net Banking
+ORD0084,2025-12-23,Monitor,2,12000,24000,West,Corporate,Net Banking
+ORD0085,2025-12-02,Mobile,2,25000,50000,South,Retail,Net Banking
+ORD0086,2025-12-23,Mobile,2,25000,50000,West,Retail,Card
+ORD0087,2025-03-10,Laptop,4,55000,220000,West,Wholesale,Cash
+ORD0088,2025-09-16,Keyboard,5,1500,7500,West,Wholesale,Net Banking
+ORD0089,2025-08-19,Mobile,4,25000,100000,East,Retail,Cash
+ORD0090,2025-11-17,Monitor,4,12000,48000,North,Corporate,Net Banking
+ORD0091,2025-05-01,Laptop,3,55000,165000,East,Corporate,Cash
+ORD0092,2025-03-12,Monitor,1,12000,12000,North,Retail,Net Banking
+ORD0093,2025-02-02,Mobile,2,25000,50000,West,Corporate,Cash
+ORD0094,2025-08-01,Monitor,4,12000,48000,South,Retail,Net Banking
+ORD0095,2025-12-23,Keyboard,5,1500,7500,South,Wholesale,Net Banking
+ORD0096,2025-06-30,Keyboard,1,1500,1500,East,Corporate,Net Banking
+ORD0097,2025-11-05,Monitor,5,12000,60000,North,Corporate,Card
+ORD0098,2025-09-06,Headphones,4,2000,8000,South,Corporate,Cash
+ORD0099,2025-08-28,Keyboard,2,1500,3000,North,Wholesale,UPI
+ORD0100,2025-10-16,Keyboard,5,1500,7500,South,Retail,Net Banking
+ORD0101,2025-04-04,Mobile,4,25000,100000,South,Corporate,Net Banking
+ORD0102,2025-08-21,Headphones,2,2000,4000,East,Corporate,Net Banking
+ORD0103,2025-05-10,Headphones,4,2000,8000,South,Corporate,UPI
+ORD0104,2025-06-29,Monitor,1,12000,12000,North,Wholesale,UPI
+ORD0105,2025-05-07,Laptop,1,55000,55000,North,Retail,Card
+ORD0106,2025-08-31,Mobile,2,25000,50000,South,Wholesale,Card
+ORD0107,2025-07-08,Keyboard,3,1500,4500,North,Wholesale,UPI
+ORD0108,2025-02-25,Mobile,3,25000,75000,South,Corporate,Net Banking
+ORD0109,2025-02-08,Keyboard,2,1500,3000,North,Retail,Cash
+ORD0110,2025-10-17,Monitor,1,12000,12000,South,Corporate,Net Banking
+ORD0111,2025-09-17,Headphones,1,2000,2000,East,Retail,Net Banking
+ORD0112,2025-08-10,Keyboard,1,1500,1500,East,Wholesale,Net Banking
+ORD0113,2025-04-01,Mobile,4,25000,100000,East,Wholesale,Net Banking
+ORD0114,2025-10-31,Keyboard,4,1500,6000,East,Corporate,Card
+ORD0115,2025-08-19,Laptop,3,55000,165000,North,Corporate,Net Banking
+ORD0116,2025-09-11,Headphones,1,2000,2000,East,Retail,Net Banking
+ORD0117,2025-05-13,Mobile,3,25000,75000,East,Corporate,Cash
+ORD0118,2025-09-22,Monitor,1,12000,12000,North,Retail,Card
+ORD0119,2025-10-12,Keyboard,4,1500,6000,North,Wholesale,Net Banking
+ORD0120,2025-01-09,Keyboard,4,1500,6000,South,Corporate,Card
+ORD0121,2025-06-06,Keyboard,2,1500,3000,East,Corporate,Cash
+ORD0122,2025-06-19,Keyboard,5,1500,7500,East,Wholesale,Net Banking
+ORD0123,2025-05-09,Headphones,3,2000,6000,North,Retail,Card
+ORD0124,2025-10-02,Headphones,1,2000,2000,North,Retail,Card
+ORD0125,2025-10-29,Keyboard,3,1500,4500,East,Retail,Card
+ORD0126,2025-07-04,Headphones,2,2000,4000,North,Corporate,UPI
+ORD0127,2025-05-21,Monitor,2,12000,24000,South,Retail,Cash
+ORD0128,2025-02-22,Mobile,4,25000,100000,South,Wholesale,Cash
+ORD0129,2025-08-14,Keyboard,4,1500,6000,East,Retail,UPI
+ORD0130,2025-02-28,Headphones,4,2000,8000,South,Corporate,Net Banking
+ORD0131,2025-11-19,Laptop,5,55000,275000,South,Retail,Card
+ORD0132,2025-02-13,Monitor,3,12000,36000,North,Retail,Net Banking
+ORD0133,2025-11-13,Monitor,5,12000,60000,North,Wholesale,Net Banking
+ORD0134,2025-06-02,Keyboard,4,1500,6000,West,Corporate,UPI
+ORD0135,2025-04-17,Monitor,1,12000,12000,North,Corporate,UPI
+ORD0136,2025-03-30,Mobile,2,25000,50000,South,Retail,UPI
+ORD0137,2025-12-19,Keyboard,4,1500,6000,West,Corporate,UPI
+ORD0138,2025-12-28,Mobile,3,25000,75000,East,Wholesale,Net Banking
+ORD0139,2025-05-16,Laptop,2,55000,110000,North,Corporate,UPI
+ORD0140,2025-11-28,Monitor,2,12000,24000,North,Corporate,Card
+ORD0141,2025-03-26,Laptop,1,55000,55000,East,Wholesale,Cash
+ORD0142,2025-08-28,Keyboard,1,1500,1500,East,Wholesale,Net Banking
+ORD0143,2025-10-04,Headphones,5,2000,10000,West,Corporate,UPI
+ORD0144,2025-08-10,Monitor,1,12000,12000,East,Wholesale,Cash
+ORD0145,2025-04-28,Laptop,1,55000,55000,South,Wholesale,Cash
+ORD0146,2025-03-31,Monitor,1,12000,12000,West,Wholesale,Net Banking
+ORD0147,2025-10-27,Headphones,2,2000,4000,West,Wholesale,Net Banking
+ORD0148,2025-06-28,Laptop,4,55000,220000,West,Corporate,Cash
+ORD0149,2025-06-18,Laptop,2,55000,110000,West,Wholesale,Net Banking
+ORD0150,2025-10-09,Headphones,4,2000,8000,South,Corporate,UPI
+ORD0151,2025-06-15,Headphones,3,2000,6000,South,Corporate,UPI
+ORD0152,2025-07-31,Monitor,4,12000,48000,South,Retail,Cash
+ORD0153,2025-11-17,Monitor,4,12000,48000,West,Retail,Card
+ORD0154,2025-03-09,Headphones,5,2000,10000,East,Corporate,Net Banking
+ORD0155,2025-11-19,Laptop,1,55000,55000,North,Wholesale,Card
+ORD0156,2025-01-08,Headphones,5,2000,10000,West,Retail,Card
+ORD0157,2025-03-02,Laptop,4,55000,220000,North,Corporate,Cash
+ORD0158,2025-08-01,Monitor,3,12000,36000,West,Corporate,Card
+ORD0159,2025-03-16,Keyboard,5,1500,7500,West,Retail,Card
+ORD0160,2025-08-01,Laptop,3,55000,165000,East,Wholesale,Cash
+ORD0161,2025-06-02,Laptop,3,55000,165000,West,Retail,Net Banking
+ORD0162,2025-06-26,Monitor,4,12000,48000,East,Wholesale,Net Banking
+ORD0163,2025-04-07,Keyboard,3,1500,4500,North,Wholesale,Net Banking
+ORD0164,2025-01-23,Mobile,4,25000,100000,East,Wholesale,Net Banking
+ORD0165,2025-12-06,Keyboard,4,1500,6000,North,Corporate,UPI
+ORD0166,2025-10-30,Mobile,5,25000,125000,East,Retail,Net Banking
+ORD0167,2025-08-22,Laptop,5,55000,275000,South,Wholesale,Card
+ORD0168,2025-02-08,Keyboard,2,1500,3000,West,Corporate,Cash
+ORD0169,2025-11-29,Monitor,4,12000,48000,South,Corporate,Net Banking
+ORD0170,2025-10-05,Headphones,4,2000,8000,South,Wholesale,UPI
+ORD0171,2025-04-27,Mobile,3,25000,75000,South,Corporate,UPI
+ORD0172,2025-03-27,Laptop,4,55000,220000,East,Retail,UPI
+ORD0173,2025-05-31,Headphones,1,2000,2000,East,Corporate,Net Banking
+ORD0174,2025-09-29,Mobile,2,25000,50000,West,Wholesale,Card
+ORD0175,2025-02-10,Mobile,2,25000,50000,West,Wholesale,Card
+ORD0176,2025-03-15,Keyboard,5,1500,7500,North,Corporate,Cash
+ORD0177,2025-12-08,Keyboard,3,1500,4500,South,Corporate,Cash
+ORD0178,2025-02-07,Monitor,2,12000,24000,West,Corporate,Cash
+ORD0179,2025-08-22,Keyboard,3,1500,4500,East,Retail,Net Banking
+ORD0180,2025-05-02,Keyboard,1,1500,1500,West,Wholesale,Cash
+ORD0181,2025-12-25,Monitor,3,12000,36000,East,Retail,Net Banking
+ORD0182,2025-10-17,Headphones,1,2000,2000,South,Wholesale,Net Banking
+ORD0183,2025-11-07,Headphones,2,2000,4000,East,Retail,Card
+ORD0184,2025-12-14,Monitor,3,12000,36000,North,Wholesale,UPI
+ORD0185,2025-08-14,Laptop,3,55000,165000,South,Wholesale,Cash
+ORD0186,2025-06-01,Mobile,1,25000,25000,East,Wholesale,Net Banking
+ORD0187,2025-03-09,Mobile,2,25000,50000,East,Wholesale,Cash
+ORD0188,2025-09-04,Mobile,3,25000,75000,East,Wholesale,Cash
+ORD0189,2025-02-08,Laptop,4,55000,220000,North,Retail,Net Banking
+ORD0190,2025-02-16,Monitor,3,12000,36000,West,Retail,Cash
+ORD0191,2025-08-21,Monitor,1,12000,12000,East,Wholesale,Cash
+ORD0192,2025-11-23,Monitor,4,12000,48000,East,Retail,Card
+ORD0193,2025-11-14,Keyboard,1,1500,1500,East,Wholesale,Card
+ORD0194,2025-12-25,Laptop,4,55000,220000,East,Wholesale,Net Banking
+ORD0195,2025-01-24,Laptop,2,55000,110000,South,Corporate,Net Banking
+ORD0196,2025-05-01,Laptop,1,55000,55000,North,Corporate,Net Banking
+ORD0197,2025-08-03,Headphones,5,2000,10000,North,Corporate,UPI
+ORD0198,2025-07-28,Keyboard,5,1500,7500,East,Retail,Cash
+ORD0199,2025-08-16,Mobile,4,25000,100000,North,Corporate,UPI
+ORD0200,2025-11-27,Headphones,5,2000,10000,East,Retail,Net Banking
+ORD0201,2025-03-04,Headphones,2,2000,4000,West,Retail,Card
+ORD0202,2025-01-26,Monitor,1,12000,12000,East,Retail,Card
+ORD0203,2025-02-05,Monitor,2,12000,24000,North,Wholesale,Card
+ORD0204,2025-03-17,Mobile,3,25000,75000,South,Corporate,Card
+ORD0205,2025-05-09,Mobile,5,25000,125000,North,Retail,UPI
+ORD0206,2025-07-03,Mobile,1,25000,25000,North,Wholesale,Cash
+ORD0207,2025-05-16,Laptop,2,55000,110000,South,Retail,Net Banking
+ORD0208,2025-02-02,Monitor,1,12000,12000,West,Corporate,Cash
+ORD0209,2025-02-25,Monitor,5,12000,60000,West,Wholesale,Card
+ORD0210,2025-12-04,Monitor,1,12000,12000,East,Corporate,UPI
+ORD0211,2025-07-25,Laptop,4,55000,220000,West,Wholesale,UPI
+ORD0212,2025-02-07,Keyboard,4,1500,6000,South,Corporate,Card
+ORD0213,2025-05-21,Laptop,2,55000,110000,East,Corporate,Cash
+ORD0214,2025-11-06,Keyboard,5,1500,7500,West,Retail,UPI
+ORD0215,2025-08-09,Monitor,2,12000,24000,West,Retail,Net Banking
+ORD0216,2025-07-24,Headphones,4,2000,8000,West,Wholesale,UPI
+ORD0217,2025-06-10,Headphones,4,2000,8000,East,Corporate,Card
+ORD0218,2025-02-16,Keyboard,1,1500,1500,South,Retail,Net Banking
+ORD0219,2025-03-08,Laptop,3,55000,165000,South,Wholesale,Cash
+ORD0220,2025-07-01,Laptop,4,55000,220000,West,Wholesale,UPI
+ORD0221,2025-06-09,Headphones,5,2000,10000,East,Retail,Card
+ORD0222,2025-04-25,Mobile,4,25000,100000,South,Corporate,Cash
+ORD0223,2025-10-21,Laptop,3,55000,165000,North,Corporate,UPI
+ORD0224,2025-01-15,Monitor,3,12000,36000,North,Corporate,Cash
+ORD0225,2025-01-04,Headphones,3,2000,6000,North,Retail,Net Banking
+ORD0226,2025-11-21,Laptop,2,55000,110000,South,Retail,Card
+ORD0227,2025-08-21,Keyboard,4,1500,6000,East,Retail,Cash
+ORD0228,2025-10-18,Headphones,3,2000,6000,South,Retail,Card
+ORD0229,2025-01-26,Mobile,5,25000,125000,South,Corporate,Net Banking
+ORD0230,2025-11-07,Keyboard,4,1500,6000,West,Corporate,Cash
+ORD0231,2025-02-28,Mobile,5,25000,125000,East,Corporate,UPI
+ORD0232,2025-09-07,Headphones,5,2000,10000,East,Retail,Card
+ORD0233,2025-01-29,Keyboard,5,1500,7500,South,Retail,Cash
+ORD0234,2025-05-11,Mobile,2,25000,50000,East,Corporate,UPI
+ORD0235,2025-08-09,Laptop,4,55000,220000,North,Retail,Net Banking
+ORD0236,2025-09-14,Monitor,2,12000,24000,East,Retail,Net Banking
+ORD0237,2025-01-10,Laptop,4,55000,220000,West,Retail,Cash
+ORD0238,2025-10-21,Monitor,4,12000,48000,West,Wholesale,Net Banking
+ORD0239,2025-07-27,Headphones,1,2000,2000,South,Corporate,Card
+ORD0240,2025-12-20,Monitor,4,12000,48000,East,Retail,Net Banking
+ORD0241,2025-08-12,Laptop,2,55000,110000,West,Wholesale,UPI
+ORD0242,2025-06-23,Keyboard,3,1500,4500,North,Corporate,Card
+ORD0243,2025-11-21,Laptop,5,55000,275000,South,Wholesale,Card
+ORD0244,2025-11-27,Headphones,3,2000,6000,North,Retail,UPI
+ORD0245,2025-04-12,Mobile,3,25000,75000,North,Wholesale,Card
+ORD0246,2025-11-18,Laptop,2,55000,110000,West,Corporate,Net Banking
+ORD0247,2025-06-15,Monitor,5,12000,60000,East,Retail,Net Banking
+ORD0248,2025-08-15,Laptop,4,55000,220000,East,Corporate,UPI
+ORD0249,2025-02-07,Headphones,5,2000,10000,East,Corporate,Net Banking
+ORD0250,2025-07-08,Laptop,1,55000,55000,East,Retail,UPI
+ORD0251,2025-09-17,Monitor,5,12000,60000,West,Corporate,UPI
+ORD0252,2025-11-30,Keyboard,5,1500,7500,North,Corporate,Net Banking
+ORD0253,2025-02-01,Monitor,2,12000,24000,West,Retail,Cash
+ORD0254,2025-11-27,Laptop,5,55000,275000,North,Retail,Card
+ORD0255,2025-09-26,Keyboard,4,1500,6000,North,Corporate,Cash
+ORD0256,2025-07-29,Headphones,4,2000,8000,East,Wholesale,UPI
+ORD0257,2025-06-18,Headphones,1,2000,2000,South,Wholesale,Net Banking
+ORD0258,2025-12-03,Headphones,3,2000,6000,North,Corporate,UPI
+ORD0259,2025-06-29,Monitor,2,12000,24000,East,Wholesale,Net Banking
+ORD0260,2025-12-29,Mobile,5,25000,125000,South,Corporate,Net Banking
+ORD0261,2025-12-10,Headphones,2,2000,4000,South,Wholesale,Net Banking
+ORD0262,2025-01-10,Monitor,3,12000,36000,East,Corporate,Card
+ORD0263,2025-09-06,Mobile,3,25000,75000,North,Retail,Card
+ORD0264,2025-06-01,Mobile,1,25000,25000,South,Wholesale,UPI
+ORD0265,2025-03-09,Headphones,5,2000,10000,West,Retail,Card
+ORD0266,2025-03-26,Mobile,5,25000,125000,West,Retail,Net Banking
+ORD0267,2025-08-16,Headphones,2,2000,4000,East,Wholesale,Net Banking
+ORD0268,2025-05-03,Mobile,5,25000,125000,East,Corporate,Card
+ORD0269,2025-08-14,Headphones,5,2000,10000,West,Corporate,Net Banking
+ORD0270,2025-08-03,Monitor,5,12000,60000,North,Retail,Card
+ORD0271,2025-11-25,Headphones,1,2000,2000,West,Corporate,UPI
+ORD0272,2025-05-26,Monitor,1,12000,12000,South,Retail,Cash
+ORD0273,2025-03-17,Keyboard,5,1500,7500,West,Retail,Card
+ORD0274,2025-01-14,Keyboard,3,1500,4500,West,Retail,Net Banking
+ORD0275,2025-05-01,Monitor,3,12000,36000,West,Retail,Cash
+ORD0276,2025-06-13,Mobile,1,25000,25000,South,Wholesale,Cash
+ORD0277,2025-01-20,Mobile,2,25000,50000,East,Corporate,Card
+ORD0278,2025-11-12,Keyboard,4,1500,6000,South,Retail,UPI
+ORD0279,2025-03-18,Headphones,2,2000,4000,West,Retail,Cash
+ORD0280,2025-03-04,Mobile,3,25000,75000,South,Retail,Net Banking
+ORD0281,2025-02-02,Monitor,4,12000,48000,South,Corporate,UPI
+ORD0282,2025-05-04,Monitor,5,12000,60000,North,Corporate,Net Banking
+ORD0283,2025-06-30,Laptop,5,55000,275000,North,Wholesale,Net Banking
+ORD0284,2025-09-26,Mobile,1,25000,25000,East,Retail,UPI
+ORD0285,2025-01-23,Keyboard,4,1500,6000,West,Corporate,Cash
+ORD0286,2025-02-04,Laptop,3,55000,165000,East,Retail,UPI
+ORD0287,2025-03-10,Monitor,3,12000,36000,South,Corporate,Cash
+ORD0288,2025-12-23,Mobile,4,25000,100000,West,Wholesale,Card
+ORD0289,2025-08-23,Mobile,1,25000,25000,South,Corporate,Card
+ORD0290,2025-01-22,Laptop,2,55000,110000,East,Corporate,Net Banking
+ORD0291,2025-05-10,Monitor,4,12000,48000,South,Wholesale,Card
+ORD0292,2025-01-25,Headphones,3,2000,6000,East,Corporate,UPI
+ORD0293,2025-07-24,Headphones,4,2000,8000,West,Corporate,Cash
+ORD0294,2025-12-21,Mobile,4,25000,100000,West,Corporate,Cash
+ORD0295,2025-02-10,Laptop,4,55000,220000,West,Wholesale,Card
+ORD0296,2025-06-14,Monitor,3,12000,36000,South,Retail,Cash
+ORD0297,2025-08-17,Headphones,3,2000,6000,West,Retail,Net Banking
+ORD0298,2025-01-22,Headphones,4,2000,8000,East,Wholesale,Net Banking
+ORD0299,2025-02-08,Headphones,1,2000,2000,West,Corporate,Card
+ORD0300,2025-11-08,Laptop,2,55000,110000,West,Retail,Card
+ORD0301,2025-11-27,Laptop,2,55000,110000,East,Corporate,Net Banking
+ORD0302,2025-11-06,Monitor,1,12000,12000,North,Wholesale,Net Banking
+ORD0303,2025-08-16,Headphones,3,2000,6000,South,Wholesale,Card
+ORD0304,2025-07-23,Monitor,3,12000,36000,East,Wholesale,Cash
+ORD0305,2025-01-14,Mobile,1,25000,25000,North,Corporate,Net Banking
+ORD0306,2025-05-15,Monitor,1,12000,12000,East,Wholesale,Net Banking
+ORD0307,2025-05-27,Mobile,5,25000,125000,West,Retail,UPI
+ORD0308,2025-08-20,Mobile,1,25000,25000,North,Wholesale,Net Banking
+ORD0309,2025-12-08,Laptop,3,55000,165000,East,Wholesale,UPI
+ORD0310,2025-05-29,Monitor,5,12000,60000,East,Retail,Card
+ORD0311,2025-04-25,Headphones,5,2000,10000,South,Retail,Card
+ORD0312,2025-01-14,Mobile,4,25000,100000,East,Wholesale,Cash
+ORD0313,2025-03-08,Keyboard,5,1500,7500,South,Retail,Cash
+ORD0314,2025-09-27,Keyboard,4,1500,6000,West,Corporate,UPI
+ORD0315,2025-11-25,Mobile,3,25000,75000,South,Corporate,Net Banking
+ORD0316,2025-03-07,Monitor,3,12000,36000,North,Retail,Net Banking
+ORD0317,2025-03-05,Monitor,1,12000,12000,North,Corporate,Card
+ORD0318,2025-12-30,Mobile,3,25000,75000,North,Corporate,Cash
+ORD0319,2025-04-11,Laptop,3,55000,165000,East,Retail,Cash
+ORD0320,2025-02-17,Monitor,5,12000,60000,North,Wholesale,Card
+ORD0321,2025-11-06,Mobile,5,25000,125000,East,Wholesale,UPI
+ORD0322,2025-01-24,Laptop,1,55000,55000,East,Wholesale,Card
+ORD0323,2025-11-13,Monitor,4,12000,48000,South,Corporate,Cash
+ORD0324,2025-05-06,Headphones,4,2000,8000,West,Corporate,Net Banking
+ORD0325,2025-03-22,Laptop,1,55000,55000,West,Corporate,Net Banking
+ORD0326,2025-06-24,Keyboard,2,1500,3000,North,Corporate,Cash
+ORD0327,2025-03-08,Headphones,4,2000,8000,East,Wholesale,UPI
+ORD0328,2025-08-27,Headphones,2,2000,4000,South,Corporate,Net Banking
+ORD0329,2025-02-19,Mobile,2,25000,50000,South,Corporate,Net Banking
+ORD0330,2025-05-08,Monitor,4,12000,48000,North,Corporate,Cash
+ORD0331,2025-09-13,Mobile,2,25000,50000,West,Corporate,Cash
+ORD0332,2025-02-16,Keyboard,1,1500,1500,West,Wholesale,Net Banking
+ORD0333,2025-10-26,Mobile,2,25000,50000,East,Retail,UPI
+ORD0334,2025-11-02,Headphones,4,2000,8000,West,Corporate,UPI
+ORD0335,2025-03-10,Laptop,4,55000,220000,East,Wholesale,Cash
+ORD0336,2025-01-24,Keyboard,3,1500,4500,West,Retail,Card
+ORD0337,2025-05-28,Headphones,5,2000,10000,South,Corporate,Net Banking
+ORD0338,2025-11-16,Monitor,3,12000,36000,South,Retail,UPI
+ORD0339,2025-06-23,Keyboard,3,1500,4500,East,Retail,Card
+ORD0340,2025-07-25,Monitor,5,12000,60000,South,Retail,UPI
+ORD0341,2025-08-31,Mobile,3,25000,75000,West,Retail,Card
+ORD0342,2025-06-13,Headphones,5,2000,10000,North,Corporate,Cash
+ORD0343,2025-09-17,Monitor,3,12000,36000,West,Wholesale,Cash
+ORD0344,2025-07-08,Keyboard,1,1500,1500,East,Wholesale,UPI
+ORD0345,2025-06-07,Keyboard,5,1500,7500,South,Wholesale,Net Banking
+ORD0346,2025-10-23,Headphones,5,2000,10000,North,Wholesale,UPI
+ORD0347,2025-03-29,Monitor,4,12000,48000,West,Retail,Card
+ORD0348,2025-12-25,Laptop,5,55000,275000,South,Retail,UPI
+ORD0349,2025-08-03,Keyboard,3,1500,4500,North,Corporate,Card
+ORD0350,2025-11-10,Keyboard,5,1500,7500,West,Wholesale,UPI
+ORD0351,2025-04-17,Mobile,5,25000,125000,East,Wholesale,Net Banking
+ORD0352,2025-06-10,Monitor,4,12000,48000,North,Corporate,Cash
+ORD0353,2025-12-13,Monitor,3,12000,36000,East,Wholesale,Net Banking
+ORD0354,2025-05-23,Mobile,2,25000,50000,East,Retail,Cash
+ORD0355,2025-12-20,Headphones,2,2000,4000,West,Corporate,Net Banking
+ORD0356,2025-05-21,Headphones,5,2000,10000,East,Retail,Net Banking
+ORD0357,2025-03-16,Keyboard,3,1500,4500,East,Retail,Cash
+ORD0358,2025-08-15,Laptop,3,55000,165000,East,Wholesale,Net Banking
+ORD0359,2025-10-03,Mobile,2,25000,50000,East,Wholesale,Cash
+ORD0360,2025-11-12,Mobile,1,25000,25000,North,Retail,UPI
+ORD0361,2025-11-23,Monitor,2,12000,24000,North,Retail,UPI
+ORD0362,2025-08-30,Keyboard,3,1500,4500,South,Wholesale,Card
+ORD0363,2025-03-22,Laptop,5,55000,275000,West,Wholesale,Net Banking
+ORD0364,2025-05-28,Keyboard,2,1500,3000,East,Corporate,UPI
+ORD0365,2025-04-29,Laptop,5,55000,275000,South,Retail,Net Banking
+ORD0366,2025-07-23,Mobile,1,25000,25000,West,Retail,Cash
+ORD0367,2025-06-02,Laptop,1,55000,55000,South,Corporate,Cash
+ORD0368,2025-09-26,Keyboard,5,1500,7500,West,Retail,Net Banking
+ORD0369,2025-02-27,Headphones,2,2000,4000,East,Retail,Net Banking
+ORD0370,2025-01-08,Headphones,2,2000,4000,East,Corporate,Card
+ORD0371,2025-11-24,Mobile,5,25000,125000,West,Corporate,Cash
+ORD0372,2025-12-09,Laptop,4,55000,220000,South,Retail,Card
+ORD0373,2025-05-08,Keyboard,3,1500,4500,South,Corporate,Net Banking
+ORD0374,2025-05-17,Mobile,4,25000,100000,East,Corporate,UPI
+ORD0375,2025-12-21,Headphones,3,2000,6000,North,Retail,UPI
+ORD0376,2025-03-23,Keyboard,3,1500,4500,West,Wholesale,Cash
+ORD0377,2025-07-08,Laptop,3,55000,165000,North,Retail,Card
+ORD0378,2025-08-21,Keyboard,2,1500,3000,East,Corporate,Net Banking
+ORD0379,2025-05-07,Monitor,2,12000,24000,South,Wholesale,Net Banking
+ORD0380,2025-02-09,Monitor,3,12000,36000,South,Retail,Card
+ORD0381,2025-03-18,Monitor,5,12000,60000,North,Corporate,Net Banking
+ORD0382,2025-10-26,Laptop,2,55000,110000,West,Retail,Net Banking
+ORD0383,2025-03-09,Laptop,4,55000,220000,West,Corporate,UPI
+ORD0384,2025-12-11,Monitor,4,12000,48000,East,Wholesale,UPI
+ORD0385,2025-01-02,Keyboard,3,1500,4500,North,Wholesale,UPI
+ORD0386,2025-06-26,Laptop,4,55000,220000,South,Wholesale,UPI
+ORD0387,2025-01-17,Laptop,4,55000,220000,East,Corporate,Card
+ORD0388,2025-07-11,Mobile,4,25000,100000,West,Corporate,Net Banking
+ORD0389,2025-12-16,Keyboard,1,1500,1500,North,Wholesale,Cash
+ORD0390,2025-10-03,Laptop,2,55000,110000,West,Wholesale,Card
+ORD0391,2025-01-12,Mobile,1,25000,25000,East,Corporate,Net Banking
+ORD0392,2025-04-28,Monitor,4,12000,48000,North,Corporate,Cash
+ORD0393,2025-04-07,Mobile,3,25000,75000,South,Retail,Net Banking
+ORD0394,2025-05-04,Monitor,1,12000,12000,North,Retail,UPI
+ORD0395,2025-08-17,Monitor,1,12000,12000,South,Retail,UPI
+ORD0396,2025-04-30,Keyboard,4,1500,6000,North,Retail,Card
+ORD0397,2025-04-30,Monitor,3,12000,36000,East,Wholesale,Cash
+ORD0398,2025-03-15,Mobile,3,25000,75000,North,Corporate,Cash
+ORD0399,2025-10-13,Headphones,1,2000,2000,North,Wholesale,Net Banking
+ORD0400,2025-01-25,Monitor,4,12000,48000,East,Wholesale,Net Banking
+ORD0401,2025-12-23,Monitor,3,12000,36000,West,Corporate,Card
+ORD0402,2025-04-05,Headphones,4,2000,8000,West,Retail,Card
+ORD0403,2025-08-26,Headphones,2,2000,4000,South,Wholesale,Net Banking
+ORD0404,2025-09-29,Keyboard,5,1500,7500,North,Corporate,Card
+ORD0405,2025-06-19,Headphones,2,2000,4000,South,Corporate,Cash
+ORD0406,2025-04-08,Laptop,5,55000,275000,South,Corporate,Net Banking
+ORD0407,2025-01-21,Monitor,5,12000,60000,South,Retail,Card
+ORD0408,2025-06-20,Keyboard,2,1500,3000,East,Retail,Card
+ORD0409,2025-09-03,Mobile,1,25000,25000,North,Wholesale,Card
+ORD0410,2025-10-10,Keyboard,2,1500,3000,East,Corporate,Net Banking
+ORD0411,2025-11-29,Keyboard,5,1500,7500,East,Corporate,Cash
+ORD0412,2025-09-12,Headphones,5,2000,10000,West,Retail,Net Banking
+ORD0413,2025-07-09,Headphones,2,2000,4000,East,Corporate,UPI
+ORD0414,2025-03-16,Monitor,2,12000,24000,South,Corporate,Net Banking
+ORD0415,2025-04-11,Headphones,2,2000,4000,East,Retail,Net Banking
+ORD0416,2025-09-13,Monitor,2,12000,24000,East,Corporate,Net Banking
+ORD0417,2025-03-28,Keyboard,4,1500,6000,East,Retail,Card
+ORD0418,2025-04-05,Monitor,4,12000,48000,South,Wholesale,UPI
+ORD0419,2025-01-04,Laptop,1,55000,55000,West,Retail,Card
+ORD0420,2025-01-05,Laptop,2,55000,110000,North,Wholesale,Net Banking
+ORD0421,2025-11-13,Headphones,1,2000,2000,West,Wholesale,Net Banking
+ORD0422,2025-09-30,Laptop,1,55000,55000,West,Retail,UPI
+ORD0423,2025-10-02,Monitor,3,12000,36000,East,Retail,Net Banking
+ORD0424,2025-02-19,Mobile,1,25000,25000,North,Retail,Card
+ORD0425,2025-05-10,Monitor,5,12000,60000,East,Corporate,Net Banking
+ORD0426,2025-07-27,Laptop,3,55000,165000,West,Wholesale,Card
+ORD0427,2025-12-17,Mobile,3,25000,75000,South,Wholesale,UPI
+ORD0428,2025-07-14,Laptop,4,55000,220000,West,Wholesale,Net Banking
+ORD0429,2025-12-26,Laptop,1,55000,55000,North,Retail,Net Banking
+ORD0430,2025-10-17,Keyboard,3,1500,4500,South,Wholesale,UPI
+ORD0431,2025-12-21,Mobile,2,25000,50000,West,Corporate,UPI
+ORD0432,2025-10-06,Laptop,3,55000,165000,South,Retail,Cash
+ORD0433,2025-10-28,Laptop,2,55000,110000,North,Wholesale,Net Banking
+ORD0434,2025-03-25,Laptop,3,55000,165000,North,Wholesale,Net Banking
+ORD0435,2025-07-16,Monitor,3,12000,36000,North,Wholesale,UPI
+ORD0436,2025-01-28,Monitor,3,12000,36000,South,Corporate,Card
+ORD0437,2025-11-06,Laptop,3,55000,165000,West,Corporate,UPI
+ORD0438,2025-09-09,Headphones,4,2000,8000,North,Corporate,Net Banking
+ORD0439,2025-12-15,Keyboard,2,1500,3000,West,Retail,Cash
+ORD0440,2025-02-12,Mobile,1,25000,25000,East,Retail,Net Banking
+ORD0441,2025-06-12,Mobile,4,25000,100000,East,Retail,UPI
+ORD0442,2025-08-16,Laptop,3,55000,165000,East,Corporate,UPI
+ORD0443,2025-04-06,Mobile,1,25000,25000,West,Corporate,Net Banking
+ORD0444,2025-02-15,Laptop,1,55000,55000,East,Wholesale,UPI
+ORD0445,2025-06-16,Monitor,5,12000,60000,West,Retail,Cash
+ORD0446,2025-02-13,Keyboard,4,1500,6000,North,Wholesale,Card
+ORD0447,2025-03-13,Keyboard,2,1500,3000,East,Corporate,Cash
+ORD0448,2025-02-02,Keyboard,2,1500,3000,North,Corporate,Cash
+ORD0449,2025-09-05,Keyboard,3,1500,4500,South,Corporate,Cash
+ORD0450,2025-11-01,Mobile,4,25000,100000,North,Corporate,UPI
+ORD0451,2025-01-04,Mobile,3,25000,75000,West,Corporate,Net Banking
+ORD0452,2025-06-21,Headphones,4,2000,8000,West,Wholesale,Card
+ORD0453,2025-11-05,Headphones,3,2000,6000,North,Corporate,Cash
+ORD0454,2025-06-13,Mobile,4,25000,100000,East,Wholesale,Net Banking
+ORD0455,2025-06-16,Monitor,2,12000,24000,West,Corporate,Net Banking
+ORD0456,2025-10-16,Headphones,1,2000,2000,North,Wholesale,Card
+ORD0457,2025-08-25,Monitor,1,12000,12000,North,Corporate,Cash
+ORD0458,2025-12-11,Laptop,4,55000,220000,West,Retail,Cash
+ORD0459,2025-12-04,Mobile,3,25000,75000,North,Wholesale,Net Banking
+ORD0460,2025-08-18,Keyboard,1,1500,1500,West,Wholesale,Net Banking
+ORD0461,2025-12-21,Monitor,5,12000,60000,West,Wholesale,UPI
+ORD0462,2025-11-01,Headphones,5,2000,10000,South,Retail,Card
+ORD0463,2025-11-28,Headphones,2,2000,4000,South,Wholesale,Net Banking
+ORD0464,2025-02-24,Headphones,4,2000,8000,South,Retail,Cash
+ORD0465,2025-09-23,Mobile,5,25000,125000,North,Corporate,Cash
+ORD0466,2025-12-14,Keyboard,4,1500,6000,North,Corporate,UPI
+ORD0467,2025-06-01,Keyboard,1,1500,1500,West,Retail,UPI
+ORD0468,2025-06-09,Mobile,3,25000,75000,East,Corporate,Card
+ORD0469,2025-06-28,Monitor,4,12000,48000,West,Retail,Net Banking
+ORD0470,2025-02-04,Keyboard,3,1500,4500,East,Retail,UPI
+ORD0471,2025-11-28,Laptop,3,55000,165000,South,Wholesale,Card
+ORD0472,2025-03-31,Mobile,5,25000,125000,North,Corporate,Net Banking
+ORD0473,2025-07-27,Keyboard,2,1500,3000,North,Retail,Net Banking
+ORD0474,2025-11-11,Keyboard,1,1500,1500,North,Corporate,Net Banking
+ORD0475,2025-12-27,Keyboard,1,1500,1500,North,Retail,Cash
+ORD0476,2025-02-22,Laptop,5,55000,275000,North,Corporate,Cash
+ORD0477,2025-02-28,Mobile,4,25000,100000,East,Wholesale,Net Banking
+ORD0478,2025-11-02,Monitor,3,12000,36000,West,Wholesale,Net Banking
+ORD0479,2025-06-28,Monitor,1,12000,12000,East,Corporate,Card
+ORD0480,2025-10-30,Headphones,5,2000,10000,South,Wholesale,Card
+ORD0481,2025-05-03,Headphones,1,2000,2000,East,Retail,Card
+ORD0482,2025-09-19,Headphones,2,2000,4000,West,Corporate,Card
+ORD0483,2025-08-05,Monitor,4,12000,48000,North,Corporate,Card
+ORD0484,2025-09-08,Monitor,2,12000,24000,East,Retail,Card
+ORD0485,2025-11-14,Headphones,4,2000,8000,South,Corporate,UPI
+ORD0486,2025-04-10,Keyboard,2,1500,3000,West,Wholesale,Net Banking
+ORD0487,2025-08-01,Keyboard,4,1500,6000,West,Corporate,Card
+ORD0488,2025-01-16,Laptop,5,55000,275000,North,Corporate,UPI
+ORD0489,2025-10-03,Headphones,2,2000,4000,East,Retail,Net Banking
+ORD0490,2025-10-09,Monitor,4,12000,48000,South,Wholesale,UPI
+ORD0491,2025-07-07,Headphones,5,2000,10000,South,Wholesale,Net Banking
+ORD0492,2025-08-06,Monitor,2,12000,24000,South,Wholesale,Card
+ORD0493,2025-08-19,Headphones,1,2000,2000,East,Corporate,UPI
+ORD0494,2025-05-02,Keyboard,1,1500,1500,North,Wholesale,Cash
+ORD0495,2025-03-26,Monitor,4,12000,48000,North,Retail,Card
+ORD0496,2025-06-29,Laptop,5,55000,275000,East,Wholesale,Card
+ORD0497,2025-05-29,Headphones,3,2000,6000,East,Wholesale,UPI
+ORD0498,2025-01-31,Mobile,4,25000,100000,East,Wholesale,Card
+ORD0499,2025-03-16,Mobile,2,25000,50000,East,Retail,Net Banking
+ORD0500,2025-10-23,Keyboard,2,1500,3000,East,Wholesale,Net Banking
+ORD0501,2025-02-08,Keyboard,4,1500,6000,South,Corporate,Cash
+ORD0502,2025-09-07,Headphones,4,2000,8000,East,Wholesale,UPI
+ORD0503,2025-11-22,Laptop,4,55000,220000,East,Retail,Net Banking
+ORD0504,2025-04-19,Mobile,4,25000,100000,West,Corporate,Cash
+ORD0505,2025-10-08,Headphones,3,2000,6000,North,Wholesale,Net Banking
+ORD0506,2025-01-24,Headphones,1,2000,2000,South,Wholesale,Net Banking
+ORD0507,2025-03-22,Laptop,1,55000,55000,West,Corporate,UPI
+ORD0508,2025-12-19,Keyboard,2,1500,3000,North,Wholesale,Cash
+ORD0509,2025-02-17,Mobile,3,25000,75000,East,Corporate,UPI
+ORD0510,2025-01-27,Headphones,2,2000,4000,West,Wholesale,Cash
+ORD0511,2025-12-02,Mobile,4,25000,100000,South,Wholesale,UPI
+ORD0512,2025-09-02,Laptop,2,55000,110000,South,Retail,Card
+ORD0513,2025-01-05,Monitor,4,12000,48000,South,Wholesale,Cash
+ORD0514,2025-12-22,Laptop,4,55000,220000,North,Corporate,UPI
+ORD0515,2025-02-15,Mobile,4,25000,100000,South,Retail,Cash
+ORD0516,2025-03-12,Headphones,3,2000,6000,West,Retail,Card
+ORD0517,2025-10-16,Laptop,5,55000,275000,South,Wholesale,Card
+ORD0518,2025-04-20,Keyboard,3,1500,4500,North,Corporate,Net Banking
+ORD0519,2025-02-21,Mobile,1,25000,25000,North,Retail,Net Banking
+ORD0520,2025-06-11,Headphones,4,2000,8000,North,Retail,Cash
+ORD0521,2025-10-11,Laptop,2,55000,110000,East,Wholesale,UPI
+ORD0522,2025-09-23,Headphones,2,2000,4000,North,Wholesale,Net Banking
+ORD0523,2025-05-03,Headphones,1,2000,2000,West,Corporate,UPI
+ORD0524,2025-11-23,Mobile,4,25000,100000,South,Wholesale,UPI
+ORD0525,2025-03-09,Headphones,3,2000,6000,West,Wholesale,Net Banking
+ORD0526,2025-12-16,Headphones,5,2000,10000,North,Corporate,UPI
+ORD0527,2025-02-04,Laptop,5,55000,275000,South,Corporate,Card
+ORD0528,2025-07-23,Laptop,1,55000,55000,East,Wholesale,Net Banking
+ORD0529,2025-02-12,Keyboard,4,1500,6000,North,Corporate,UPI
+ORD0530,2025-09-19,Headphones,1,2000,2000,North,Retail,Cash
+ORD0531,2025-11-21,Keyboard,5,1500,7500,South,Corporate,Net Banking
+ORD0532,2025-05-06,Mobile,1,25000,25000,South,Corporate,UPI
+ORD0533,2025-11-08,Keyboard,5,1500,7500,South,Corporate,Card
+ORD0534,2025-12-29,Laptop,1,55000,55000,North,Wholesale,UPI
+ORD0535,2025-06-27,Mobile,4,25000,100000,East,Retail,Cash
+ORD0536,2025-03-02,Mobile,3,25000,75000,South,Corporate,Net Banking
+ORD0537,2025-02-02,Headphones,5,2000,10000,East,Wholesale,UPI
+ORD0538,2025-09-19,Keyboard,4,1500,6000,East,Retail,Net Banking
+ORD0539,2025-07-08,Monitor,2,12000,24000,North,Corporate,UPI
+ORD0540,2025-04-27,Monitor,1,12000,12000,South,Retail,UPI
+ORD0541,2025-08-30,Mobile,1,25000,25000,East,Corporate,Card
+ORD0542,2025-10-11,Mobile,1,25000,25000,West,Retail,Cash
+ORD0543,2025-06-13,Mobile,4,25000,100000,East,Retail,Cash
+ORD0544,2025-12-11,Laptop,5,55000,275000,South,Retail,Card
+ORD0545,2025-07-25,Monitor,1,12000,12000,South,Corporate,Cash
+ORD0546,2025-02-14,Headphones,3,2000,6000,West,Retail,Cash
+ORD0547,2025-10-16,Mobile,3,25000,75000,East,Wholesale,Card
+ORD0548,2025-10-30,Keyboard,3,1500,4500,West,Retail,Card
+ORD0549,2025-07-29,Mobile,1,25000,25000,South,Retail,Cash
+ORD0550,2025-01-01,Laptop,3,55000,165000,West,Wholesale,Cash
+ORD0551,2025-09-29,Laptop,2,55000,110000,North,Corporate,Net Banking
+ORD0552,2025-12-31,Laptop,2,55000,110000,East,Retail,UPI
+ORD0553,2025-07-31,Mobile,5,25000,125000,East,Corporate,UPI
+ORD0554,2025-09-16,Monitor,1,12000,12000,North,Wholesale,Net Banking
+ORD0555,2025-10-18,Laptop,5,55000,275000,South,Corporate,Card
+ORD0556,2025-05-14,Mobile,3,25000,75000,East,Corporate,Cash
+ORD0557,2025-05-20,Headphones,4,2000,8000,North,Retail,Card
+ORD0558,2025-02-25,Mobile,5,25000,125000,North,Retail,Card
+ORD0559,2025-06-10,Keyboard,4,1500,6000,West,Retail,Cash
+ORD0560,2025-06-07,Mobile,4,25000,100000,West,Corporate,UPI
+ORD0561,2025-12-18,Laptop,2,55000,110000,East,Wholesale,UPI
+ORD0562,2025-03-17,Mobile,3,25000,75000,South,Wholesale,Card
+ORD0563,2025-09-20,Headphones,4,2000,8000,South,Wholesale,Cash
+ORD0564,2025-01-16,Headphones,2,2000,4000,West,Corporate,Card
+ORD0565,2025-02-22,Laptop,4,55000,220000,North,Retail,UPI
+ORD0566,2025-03-08,Laptop,2,55000,110000,North,Corporate,Cash
+ORD0567,2025-10-28,Laptop,5,55000,275000,East,Retail,UPI
+ORD0568,2025-11-27,Laptop,2,55000,110000,West,Retail,UPI
+ORD0569,2025-01-22,Headphones,1,2000,2000,West,Retail,Card
+ORD0570,2025-07-22,Monitor,4,12000,48000,West,Retail,Net Banking
+ORD0571,2025-07-01,Keyboard,2,1500,3000,North,Retail,Cash
+ORD0572,2025-03-18,Headphones,4,2000,8000,South,Wholesale,Card
+ORD0573,2025-07-30,Headphones,4,2000,8000,West,Retail,UPI
+ORD0574,2025-03-12,Headphones,4,2000,8000,West,Retail,Card
+ORD0575,2025-07-15,Monitor,1,12000,12000,East,Corporate,Net Banking
+ORD0576,2025-09-15,Headphones,5,2000,10000,East,Corporate,Cash
+ORD0577,2025-06-13,Mobile,1,25000,25000,North,Retail,Cash
+ORD0578,2025-09-29,Laptop,4,55000,220000,East,Wholesale,Card
+ORD0579,2025-05-07,Mobile,1,25000,25000,North,Corporate,UPI
+ORD0580,2025-07-18,Mobile,5,25000,125000,East,Retail,Card
+ORD0581,2025-06-12,Mobile,5,25000,125000,East,Wholesale,UPI
+ORD0582,2025-10-16,Headphones,5,2000,10000,North,Wholesale,Card
+ORD0583,2025-06-08,Keyboard,5,1500,7500,North,Corporate,UPI
+ORD0584,2025-04-30,Laptop,1,55000,55000,North,Retail,Net Banking
+ORD0585,2025-11-11,Laptop,3,55000,165000,North,Retail,Cash
+ORD0586,2025-01-31,Mobile,3,25000,75000,South,Retail,Card
+ORD0587,2025-07-06,Laptop,5,55000,275000,South,Corporate,Net Banking
+ORD0588,2025-06-22,Monitor,1,12000,12000,East,Corporate,Card
+ORD0589,2025-11-24,Mobile,4,25000,100000,West,Wholesale,Cash
+ORD0590,2025-12-22,Mobile,5,25000,125000,East,Retail,Card
+ORD0591,2025-12-19,Keyboard,3,1500,4500,East,Retail,Card
+ORD0592,2025-07-20,Laptop,5,55000,275000,South,Retail,Cash
+ORD0593,2025-11-24,Monitor,2,12000,24000,South,Corporate,Card
+ORD0594,2025-05-02,Headphones,1,2000,2000,East,Corporate,Card
+ORD0595,2025-08-17,Laptop,3,55000,165000,South,Corporate,Card
+ORD0596,2025-06-29,Mobile,1,25000,25000,East,Retail,UPI
+ORD0597,2025-08-13,Laptop,4,55000,220000,West,Retail,Net Banking
+ORD0598,2025-06-29,Keyboard,4,1500,6000,West,Retail,Net Banking
+ORD0599,2025-03-25,Monitor,2,12000,24000,West,Retail,UPI
+ORD0600,2025-06-13,Headphones,1,2000,2000,East,Retail,UPI
+ORD0601,2025-07-12,Headphones,2,2000,4000,North,Wholesale,UPI
+ORD0602,2025-06-23,Monitor,1,12000,12000,West,Wholesale,UPI
+ORD0603,2025-11-07,Keyboard,2,1500,3000,West,Retail,UPI
+ORD0604,2025-04-16,Laptop,3,55000,165000,North,Corporate,Cash
+ORD0605,2025-05-02,Headphones,3,2000,6000,South,Retail,Net Banking
+ORD0606,2025-09-09,Monitor,5,12000,60000,North,Retail,Cash
+ORD0607,2025-02-14,Laptop,4,55000,220000,East,Wholesale,Net Banking
+ORD0608,2025-01-14,Mobile,1,25000,25000,North,Retail,Cash
+ORD0609,2025-03-01,Laptop,4,55000,220000,East,Corporate,Net Banking
+ORD0610,2025-02-16,Keyboard,3,1500,4500,West,Retail,Cash
+ORD0611,2025-04-06,Keyboard,3,1500,4500,West,Retail,Cash
+ORD0612,2025-05-15,Keyboard,4,1500,6000,North,Corporate,UPI
+ORD0613,2025-02-13,Mobile,1,25000,25000,East,Wholesale,Net Banking
+ORD0614,2025-10-11,Monitor,2,12000,24000,South,Corporate,Net Banking
+ORD0615,2025-10-21,Monitor,4,12000,48000,North,Corporate,Cash
+ORD0616,2025-01-18,Laptop,4,55000,220000,North,Retail,Net Banking
+ORD0617,2025-04-19,Mobile,2,25000,50000,North,Retail,UPI
+ORD0618,2025-12-16,Keyboard,1,1500,1500,West,Retail,Card
+ORD0619,2025-06-13,Monitor,3,12000,36000,South,Retail,Net Banking
+ORD0620,2025-10-10,Monitor,4,12000,48000,East,Corporate,Net Banking
+ORD0621,2025-10-28,Laptop,5,55000,275000,West,Retail,Net Banking
+ORD0622,2025-10-18,Mobile,2,25000,50000,South,Retail,UPI
+ORD0623,2025-06-26,Headphones,5,2000,10000,West,Corporate,Net Banking
+ORD0624,2025-11-08,Keyboard,5,1500,7500,West,Retail,Card
+ORD0625,2025-03-15,Headphones,4,2000,8000,West,Retail,Net Banking
+ORD0626,2025-01-26,Headphones,2,2000,4000,West,Corporate,Cash
+ORD0627,2025-06-05,Laptop,3,55000,165000,East,Corporate,Net Banking
+ORD0628,2025-03-10,Laptop,2,55000,110000,East,Wholesale,Net Banking
+ORD0629,2025-08-02,Headphones,3,2000,6000,South,Retail,Net Banking
+ORD0630,2025-09-06,Mobile,4,25000,100000,East,Retail,Card
+ORD0631,2025-12-30,Laptop,3,55000,165000,West,Retail,UPI
+ORD0632,2025-04-13,Mobile,2,25000,50000,South,Retail,UPI
+ORD0633,2025-07-04,Keyboard,1,1500,1500,North,Corporate,Cash
+ORD0634,2025-07-23,Keyboard,5,1500,7500,South,Wholesale,UPI
+ORD0635,2025-09-08,Mobile,3,25000,75000,West,Retail,Net Banking
+ORD0636,2025-06-29,Monitor,5,12000,60000,East,Retail,Cash
+ORD0637,2025-01-15,Laptop,3,55000,165000,West,Retail,Card
+ORD0638,2025-04-24,Monitor,2,12000,24000,North,Wholesale,Card
+ORD0639,2025-09-20,Headphones,4,2000,8000,South,Wholesale,UPI
+ORD0640,2025-11-28,Keyboard,2,1500,3000,North,Wholesale,UPI
+ORD0641,2025-11-08,Mobile,3,25000,75000,East,Wholesale,Cash
+ORD0642,2025-06-28,Keyboard,4,1500,6000,West,Corporate,Card
+ORD0643,2025-12-13,Keyboard,3,1500,4500,West,Wholesale,UPI
+ORD0644,2025-12-06,Laptop,5,55000,275000,East,Wholesale,Cash
+ORD0645,2025-09-04,Headphones,1,2000,2000,South,Corporate,Cash
+ORD0646,2025-05-14,Headphones,3,2000,6000,East,Retail,Card
+ORD0647,2025-01-30,Monitor,2,12000,24000,West,Wholesale,Cash
+ORD0648,2025-12-02,Mobile,1,25000,25000,West,Corporate,Cash
+ORD0649,2025-07-18,Keyboard,4,1500,6000,South,Wholesale,Card
+ORD0650,2025-12-18,Headphones,2,2000,4000,West,Wholesale,Cash
+ORD0651,2025-03-29,Monitor,3,12000,36000,North,Corporate,UPI
+ORD0652,2025-05-13,Keyboard,2,1500,3000,North,Wholesale,Cash
+ORD0653,2025-07-01,Laptop,2,55000,110000,North,Wholesale,Cash
+ORD0654,2025-07-10,Keyboard,3,1500,4500,East,Wholesale,Cash
+ORD0655,2025-08-29,Keyboard,1,1500,1500,South,Wholesale,UPI
+ORD0656,2025-09-14,Keyboard,2,1500,3000,South,Wholesale,Net Banking
+ORD0657,2025-07-31,Monitor,3,12000,36000,South,Retail,Card
+ORD0658,2025-07-29,Mobile,3,25000,75000,West,Retail,Cash
+ORD0659,2025-09-07,Mobile,1,25000,25000,East,Wholesale,Card
+ORD0660,2025-01-03,Headphones,1,2000,2000,West,Corporate,Card
+ORD0661,2025-03-23,Mobile,5,25000,125000,West,Retail,Card
+ORD0662,2025-11-21,Monitor,4,12000,48000,West,Corporate,Net Banking
+ORD0663,2025-01-03,Keyboard,4,1500,6000,South,Wholesale,Card
+ORD0664,2025-06-14,Headphones,1,2000,2000,North,Retail,UPI
+ORD0665,2025-12-22,Mobile,2,25000,50000,East,Corporate,Card
+ORD0666,2025-09-15,Laptop,4,55000,220000,East,Retail,UPI
+ORD0667,2025-05-29,Laptop,3,55000,165000,West,Wholesale,Cash
+ORD0668,2025-06-25,Keyboard,2,1500,3000,West,Corporate,Card
+ORD0669,2025-01-10,Mobile,4,25000,100000,North,Retail,Card
+ORD0670,2025-10-29,Mobile,1,25000,25000,North,Retail,Cash
+ORD0671,2025-11-24,Laptop,4,55000,220000,East,Wholesale,UPI
+ORD0672,2025-12-05,Monitor,1,12000,12000,South,Wholesale,UPI
+ORD0673,2025-08-02,Laptop,1,55000,55000,West,Corporate,UPI
+ORD0674,2025-08-31,Monitor,3,12000,36000,North,Retail,UPI
+ORD0675,2025-12-05,Headphones,4,2000,8000,South,Wholesale,Cash
+ORD0676,2025-12-25,Monitor,5,12000,60000,North,Corporate,UPI
+ORD0677,2025-03-02,Monitor,5,12000,60000,East,Retail,UPI
+ORD0678,2025-11-08,Keyboard,2,1500,3000,North,Corporate,Card
+ORD0679,2025-06-01,Headphones,4,2000,8000,North,Retail,Net Banking
+ORD0680,2025-06-19,Mobile,4,25000,100000,North,Retail,UPI
+ORD0681,2025-10-21,Laptop,1,55000,55000,West,Retail,UPI
+ORD0682,2025-02-21,Monitor,1,12000,12000,East,Wholesale,Card
+ORD0683,2025-05-16,Keyboard,3,1500,4500,West,Retail,UPI
+ORD0684,2025-05-29,Mobile,1,25000,25000,East,Wholesale,Cash
+ORD0685,2025-02-18,Keyboard,1,1500,1500,South,Retail,Card
+ORD0686,2025-07-03,Mobile,3,25000,75000,West,Wholesale,Cash
+ORD0687,2025-06-25,Laptop,3,55000,165000,North,Retail,Net Banking
+ORD0688,2025-05-20,Keyboard,4,1500,6000,West,Wholesale,Net Banking
+ORD0689,2025-02-27,Keyboard,2,1500,3000,North,Wholesale,UPI
+ORD0690,2025-08-02,Mobile,1,25000,25000,West,Wholesale,Net Banking
+ORD0691,2025-07-14,Mobile,5,25000,125000,East,Wholesale,UPI
+ORD0692,2025-09-07,Mobile,4,25000,100000,South,Corporate,Net Banking
+ORD0693,2025-05-14,Laptop,1,55000,55000,East,Retail,Card
+ORD0694,2025-09-25,Headphones,5,2000,10000,South,Corporate,Card
+ORD0695,2025-12-06,Keyboard,3,1500,4500,West,Retail,UPI
+ORD0696,2025-09-16,Laptop,2,55000,110000,West,Corporate,Card
+ORD0697,2025-06-14,Laptop,4,55000,220000,North,Corporate,Cash
+ORD0698,2025-04-25,Laptop,5,55000,275000,West,Corporate,Card
+ORD0699,2025-08-16,Laptop,4,55000,220000,West,Retail,Net Banking
+ORD0700,2025-03-02,Keyboard,3,1500,4500,West,Wholesale,UPI
+ORD0701,2025-07-31,Laptop,4,55000,220000,South,Wholesale,UPI
+ORD0702,2025-11-13,Laptop,5,55000,275000,East,Wholesale,Card
+ORD0703,2025-07-06,Keyboard,3,1500,4500,South,Retail,Net Banking
+ORD0704,2025-11-14,Headphones,5,2000,10000,West,Wholesale,Cash
+ORD0705,2025-02-19,Keyboard,1,1500,1500,North,Retail,Cash
+ORD0706,2025-10-08,Headphones,3,2000,6000,East,Wholesale,UPI
+ORD0707,2025-09-10,Laptop,2,55000,110000,North,Wholesale,Net Banking
+ORD0708,2025-11-09,Laptop,3,55000,165000,North,Retail,UPI
+ORD0709,2025-08-23,Keyboard,2,1500,3000,North,Wholesale,Cash
+ORD0710,2025-01-24,Laptop,4,55000,220000,South,Corporate,Net Banking
+ORD0711,2025-03-10,Monitor,5,12000,60000,West,Retail,UPI
+ORD0712,2025-10-27,Monitor,4,12000,48000,West,Wholesale,Card
+ORD0713,2025-03-07,Monitor,2,12000,24000,South,Corporate,Cash
+ORD0714,2025-08-03,Monitor,4,12000,48000,North,Corporate,Net Banking
+ORD0715,2025-08-20,Headphones,3,2000,6000,North,Retail,Net Banking
+ORD0716,2025-06-03,Monitor,5,12000,60000,East,Wholesale,Card
+ORD0717,2025-11-16,Mobile,2,25000,50000,East,Wholesale,Cash
+ORD0718,2025-09-15,Mobile,2,25000,50000,East,Wholesale,UPI
+ORD0719,2025-09-03,Headphones,5,2000,10000,West,Wholesale,Cash
+ORD0720,2025-09-25,Keyboard,1,1500,1500,South,Retail,Net Banking
+ORD0721,2025-12-10,Mobile,1,25000,25000,South,Retail,Cash
+ORD0722,2025-12-16,Mobile,3,25000,75000,East,Retail,UPI
+ORD0723,2025-10-05,Headphones,2,2000,4000,South,Corporate,Net Banking
+ORD0724,2025-12-12,Laptop,5,55000,275000,North,Wholesale,Net Banking
+ORD0725,2025-12-23,Mobile,5,25000,125000,East,Wholesale,UPI
+ORD0726,2025-08-02,Keyboard,4,1500,6000,East,Wholesale,UPI
+ORD0727,2025-04-14,Laptop,3,55000,165000,West,Retail,Cash
+ORD0728,2025-11-05,Monitor,5,12000,60000,North,Wholesale,Card
+ORD0729,2025-04-01,Headphones,4,2000,8000,South,Retail,Card
+ORD0730,2025-07-13,Monitor,1,12000,12000,South,Corporate,Cash
+ORD0731,2025-03-08,Monitor,3,12000,36000,North,Wholesale,Cash
+ORD0732,2025-08-27,Laptop,3,55000,165000,North,Retail,Card
+ORD0733,2025-01-27,Headphones,5,2000,10000,East,Corporate,Cash
+ORD0734,2025-09-27,Laptop,3,55000,165000,North,Retail,UPI
+ORD0735,2025-08-01,Monitor,2,12000,24000,West,Retail,Cash
+ORD0736,2025-12-06,Mobile,2,25000,50000,East,Corporate,Cash
+ORD0737,2025-11-13,Headphones,2,2000,4000,West,Wholesale,UPI
+ORD0738,2025-08-17,Laptop,3,55000,165000,North,Wholesale,Card
+ORD0739,2025-07-15,Laptop,3,55000,165000,South,Corporate,Cash
+ORD0740,2025-01-13,Monitor,3,12000,36000,East,Wholesale,Net Banking
+ORD0741,2025-06-01,Keyboard,1,1500,1500,North,Corporate,UPI
+ORD0742,2025-10-03,Laptop,2,55000,110000,South,Wholesale,UPI
+ORD0743,2025-12-17,Mobile,2,25000,50000,West,Retail,Card
+ORD0744,2025-11-28,Monitor,4,12000,48000,South,Wholesale,Card
+ORD0745,2025-06-19,Laptop,4,55000,220000,South,Retail,UPI
+ORD0746,2025-05-09,Laptop,2,55000,110000,South,Wholesale,Card
+ORD0747,2025-07-18,Headphones,4,2000,8000,West,Wholesale,Net Banking
+ORD0748,2025-01-09,Keyboard,3,1500,4500,West,Wholesale,UPI
+ORD0749,2025-11-25,Monitor,1,12000,12000,South,Wholesale,UPI
+ORD0750,2025-09-15,Laptop,3,55000,165000,South,Corporate,Cash
+ORD0751,2025-05-25,Monitor,1,12000,12000,West,Corporate,Net Banking
+ORD0752,2025-03-22,Laptop,4,55000,220000,North,Retail,Net Banking
+ORD0753,2025-11-21,Monitor,3,12000,36000,North,Corporate,Cash
+ORD0754,2025-10-12,Laptop,5,55000,275000,North,Retail,UPI
+ORD0755,2025-11-02,Laptop,5,55000,275000,West,Wholesale,UPI
+ORD0756,2025-06-26,Headphones,2,2000,4000,North,Corporate,Card
+ORD0757,2025-04-24,Mobile,2,25000,50000,East,Retail,UPI
+ORD0758,2025-01-28,Mobile,5,25000,125000,West,Wholesale,UPI
+ORD0759,2025-05-09,Headphones,1,2000,2000,South,Retail,Net Banking
+ORD0760,2025-03-07,Headphones,3,2000,6000,North,Retail,Cash
+ORD0761,2025-04-10,Monitor,1,12000,12000,East,Corporate,Net Banking
+ORD0762,2025-12-04,Headphones,5,2000,10000,East,Wholesale,Card
+ORD0763,2025-07-06,Monitor,5,12000,60000,East,Corporate,Card
+ORD0764,2025-05-07,Laptop,3,55000,165000,North,Wholesale,Net Banking
+ORD0765,2025-03-10,Headphones,3,2000,6000,East,Corporate,Net Banking
+ORD0766,2025-06-06,Keyboard,3,1500,4500,West,Wholesale,UPI
+ORD0767,2025-02-11,Mobile,5,25000,125000,East,Retail,Card
+ORD0768,2025-02-08,Headphones,1,2000,2000,South,Wholesale,UPI
+ORD0769,2025-07-27,Monitor,5,12000,60000,North,Retail,Cash
+ORD0770,2025-08-30,Monitor,5,12000,60000,North,Corporate,Net Banking
+ORD0771,2025-05-29,Mobile,5,25000,125000,North,Corporate,UPI
+ORD0772,2025-09-15,Keyboard,3,1500,4500,South,Wholesale,Card
+ORD0773,2025-09-21,Monitor,2,12000,24000,North,Corporate,Card
+ORD0774,2025-10-17,Mobile,5,25000,125000,North,Wholesale,Net Banking
+ORD0775,2025-04-23,Headphones,1,2000,2000,West,Retail,UPI
+ORD0776,2025-04-30,Headphones,3,2000,6000,South,Wholesale,Card
+ORD0777,2025-07-18,Monitor,3,12000,36000,West,Corporate,UPI
+ORD0778,2025-02-22,Laptop,3,55000,165000,East,Wholesale,Cash
+ORD0779,2025-10-19,Monitor,5,12000,60000,North,Corporate,Net Banking
+ORD0780,2025-12-01,Headphones,5,2000,10000,South,Wholesale,Cash
+ORD0781,2025-09-22,Keyboard,2,1500,3000,West,Corporate,Cash
+ORD0782,2025-11-06,Keyboard,4,1500,6000,South,Wholesale,Card
+ORD0783,2025-04-28,Keyboard,2,1500,3000,South,Wholesale,Cash
+ORD0784,2025-04-06,Mobile,2,25000,50000,North,Corporate,UPI
+ORD0785,2025-06-19,Mobile,4,25000,100000,South,Corporate,Net Banking
+ORD0786,2025-10-30,Keyboard,2,1500,3000,North,Wholesale,Net Banking
+ORD0787,2025-01-23,Laptop,2,55000,110000,North,Wholesale,Card
+ORD0788,2025-01-21,Mobile,5,25000,125000,North,Retail,Card
+ORD0789,2025-09-22,Headphones,2,2000,4000,West,Wholesale,UPI
+ORD0790,2025-04-21,Headphones,1,2000,2000,West,Wholesale,Net Banking
+ORD0791,2025-04-23,Keyboard,2,1500,3000,West,Wholesale,Card
+ORD0792,2025-11-16,Monitor,2,12000,24000,East,Retail,Cash
+ORD0793,2025-10-30,Keyboard,5,1500,7500,South,Retail,Net Banking
+ORD0794,2025-02-25,Keyboard,2,1500,3000,South,Retail,Net Banking
+ORD0795,2025-02-19,Mobile,5,25000,125000,North,Corporate,UPI
+ORD0796,2025-03-02,Monitor,5,12000,60000,South,Corporate,Card
+ORD0797,2025-01-01,Monitor,5,12000,60000,West,Wholesale,Net Banking
+ORD0798,2025-12-24,Headphones,1,2000,2000,West,Retail,Net Banking
+ORD0799,2025-10-29,Keyboard,3,1500,4500,South,Corporate,Card
+ORD0800,2025-04-30,Headphones,4,2000,8000,South,Corporate,Net Banking
+ORD0801,2025-01-03,Headphones,2,2000,4000,South,Wholesale,UPI
+ORD0802,2025-07-12,Monitor,1,12000,12000,North,Wholesale,Cash
+ORD0803,2025-02-24,Keyboard,3,1500,4500,North,Corporate,Cash
+ORD0804,2025-08-05,Headphones,5,2000,10000,East,Wholesale,Cash
+ORD0805,2025-07-31,Keyboard,2,1500,3000,West,Retail,Cash
+ORD0806,2025-09-05,Monitor,5,12000,60000,East,Corporate,Cash
+ORD0807,2025-12-04,Keyboard,2,1500,3000,South,Wholesale,Card
+ORD0808,2025-02-21,Keyboard,2,1500,3000,North,Wholesale,Net Banking
+ORD0809,2025-11-11,Headphones,5,2000,10000,South,Retail,Net Banking
+ORD0810,2025-03-16,Laptop,1,55000,55000,West,Wholesale,Net Banking
+ORD0811,2025-05-15,Laptop,1,55000,55000,North,Corporate,UPI
+ORD0812,2025-07-16,Monitor,1,12000,12000,West,Wholesale,Cash
+ORD0813,2025-03-31,Monitor,1,12000,12000,West,Corporate,UPI
+ORD0814,2025-05-27,Mobile,5,25000,125000,North,Retail,Card
+ORD0815,2025-12-12,Monitor,2,12000,24000,South,Corporate,Card
+ORD0816,2025-02-14,Laptop,2,55000,110000,East,Corporate,Cash
+ORD0817,2025-10-28,Keyboard,4,1500,6000,North,Wholesale,UPI
+ORD0818,2025-10-09,Laptop,1,55000,55000,East,Wholesale,Cash
+ORD0819,2025-04-26,Headphones,3,2000,6000,North,Corporate,Net Banking
+ORD0820,2025-05-14,Monitor,1,12000,12000,North,Corporate,UPI
+ORD0821,2025-09-15,Monitor,1,12000,12000,East,Corporate,UPI
+ORD0822,2025-10-03,Monitor,3,12000,36000,East,Wholesale,Net Banking
+ORD0823,2025-09-05,Keyboard,5,1500,7500,North,Corporate,Net Banking
+ORD0824,2025-01-15,Keyboard,5,1500,7500,West,Retail,Cash
+ORD0825,2025-11-21,Laptop,4,55000,220000,North,Wholesale,Card
+ORD0826,2025-06-30,Headphones,4,2000,8000,South,Wholesale,Cash
+ORD0827,2025-02-17,Mobile,3,25000,75000,West,Wholesale,Cash
+ORD0828,2025-04-02,Laptop,5,55000,275000,West,Corporate,Cash
+ORD0829,2025-05-18,Mobile,5,25000,125000,North,Wholesale,Card
+ORD0830,2025-05-01,Keyboard,2,1500,3000,North,Corporate,Card
+ORD0831,2025-05-08,Mobile,2,25000,50000,East,Retail,UPI
+ORD0832,2025-12-13,Laptop,1,55000,55000,West,Wholesale,UPI
+ORD0833,2025-09-04,Monitor,1,12000,12000,East,Wholesale,Cash
+ORD0834,2025-05-21,Keyboard,5,1500,7500,West,Retail,Cash
+ORD0835,2025-10-23,Keyboard,2,1500,3000,North,Retail,Net Banking
+ORD0836,2025-01-17,Keyboard,5,1500,7500,East,Corporate,Card
+ORD0837,2025-12-24,Keyboard,1,1500,1500,West,Corporate,UPI
+ORD0838,2025-07-14,Laptop,2,55000,110000,South,Corporate,Cash
+ORD0839,2025-04-06,Monitor,3,12000,36000,East,Retail,Cash
+ORD0840,2025-06-25,Keyboard,5,1500,7500,East,Retail,Net Banking
+ORD0841,2025-08-03,Keyboard,2,1500,3000,East,Corporate,Net Banking
+ORD0842,2025-04-03,Headphones,4,2000,8000,North,Wholesale,Card
+ORD0843,2025-05-01,Laptop,3,55000,165000,West,Corporate,Card
+ORD0844,2025-08-31,Mobile,2,25000,50000,South,Retail,Net Banking
+ORD0845,2025-11-19,Keyboard,2,1500,3000,East,Corporate,Cash
+ORD0846,2025-10-18,Headphones,5,2000,10000,South,Corporate,UPI
+ORD0847,2025-04-21,Mobile,1,25000,25000,East,Corporate,UPI
+ORD0848,2025-05-14,Keyboard,3,1500,4500,East,Corporate,Cash
+ORD0849,2025-07-30,Headphones,1,2000,2000,South,Corporate,Card
+ORD0850,2025-11-29,Monitor,5,12000,60000,North,Corporate,Cash
+ORD0851,2025-09-07,Headphones,5,2000,10000,West,Retail,Net Banking
+ORD0852,2025-08-26,Monitor,3,12000,36000,North,Retail,Cash
+ORD0853,2025-10-20,Keyboard,5,1500,7500,West,Retail,UPI
+ORD0854,2025-04-27,Mobile,3,25000,75000,East,Corporate,Cash
+ORD0855,2025-11-27,Headphones,5,2000,10000,West,Corporate,Net Banking
+ORD0856,2025-09-24,Headphones,5,2000,10000,West,Corporate,Card
+ORD0857,2025-03-06,Mobile,1,25000,25000,North,Wholesale,Cash
+ORD0858,2025-03-27,Laptop,2,55000,110000,West,Retail,UPI
+ORD0859,2025-10-08,Laptop,4,55000,220000,South,Retail,Net Banking
+ORD0860,2025-02-23,Monitor,1,12000,12000,East,Wholesale,Card
+ORD0861,2025-06-08,Laptop,4,55000,220000,North,Retail,Cash
+ORD0862,2025-03-09,Keyboard,2,1500,3000,North,Retail,UPI
+ORD0863,2025-09-01,Headphones,3,2000,6000,West,Wholesale,Cash
+ORD0864,2025-03-11,Monitor,4,12000,48000,North,Wholesale,Net Banking
+ORD0865,2025-09-26,Monitor,4,12000,48000,East,Corporate,Net Banking
+ORD0866,2025-02-15,Monitor,2,12000,24000,West,Corporate,Cash
+ORD0867,2025-03-21,Keyboard,3,1500,4500,East,Retail,UPI
+ORD0868,2025-06-26,Monitor,2,12000,24000,East,Corporate,UPI
+ORD0869,2025-06-03,Keyboard,4,1500,6000,South,Corporate,Cash
+ORD0870,2025-01-04,Monitor,2,12000,24000,East,Retail,Net Banking
+ORD0871,2025-07-22,Monitor,4,12000,48000,North,Retail,Net Banking
+ORD0872,2025-05-15,Keyboard,2,1500,3000,South,Corporate,Card
+ORD0873,2025-12-22,Monitor,5,12000,60000,East,Corporate,Cash
+ORD0874,2025-02-05,Keyboard,2,1500,3000,North,Retail,Cash
+ORD0875,2025-11-13,Laptop,4,55000,220000,West,Corporate,Net Banking
+ORD0876,2025-01-10,Mobile,3,25000,75000,North,Retail,UPI
+ORD0877,2025-05-25,Mobile,1,25000,25000,East,Retail,Net Banking
+ORD0878,2025-02-16,Laptop,2,55000,110000,North,Retail,Net Banking
+ORD0879,2025-08-04,Mobile,3,25000,75000,East,Corporate,Cash
+ORD0880,2025-06-19,Keyboard,1,1500,1500,South,Retail,UPI
+ORD0881,2025-02-06,Headphones,4,2000,8000,West,Retail,Card
+ORD0882,2025-01-07,Headphones,4,2000,8000,South,Wholesale,Card
+ORD0883,2025-05-07,Keyboard,4,1500,6000,South,Retail,Net Banking
+ORD0884,2025-12-07,Laptop,5,55000,275000,North,Corporate,Net Banking
+ORD0885,2025-03-23,Headphones,3,2000,6000,South,Wholesale,UPI
+ORD0886,2025-11-23,Headphones,4,2000,8000,East,Retail,Cash
+ORD0887,2025-02-27,Laptop,2,55000,110000,North,Wholesale,Net Banking
+ORD0888,2025-03-27,Headphones,1,2000,2000,East,Wholesale,UPI
+ORD0889,2025-01-05,Keyboard,2,1500,3000,South,Wholesale,Net Banking
+ORD0890,2025-07-10,Monitor,2,12000,24000,South,Retail,Card
+ORD0891,2025-12-18,Keyboard,1,1500,1500,East,Wholesale,UPI
+ORD0892,2025-11-27,Laptop,3,55000,165000,North,Wholesale,UPI
+ORD0893,2025-04-30,Mobile,4,25000,100000,East,Wholesale,Cash
+ORD0894,2025-01-11,Keyboard,2,1500,3000,West,Corporate,Card
+ORD0895,2025-09-06,Headphones,1,2000,2000,West,Wholesale,Cash
+ORD0896,2025-04-08,Monitor,4,12000,48000,North,Wholesale,Cash
+ORD0897,2025-05-21,Headphones,4,2000,8000,North,Retail,Card
+ORD0898,2025-05-15,Keyboard,3,1500,4500,East,Corporate,UPI
+ORD0899,2025-04-05,Monitor,4,12000,48000,South,Wholesale,Cash
+ORD0900,2025-06-14,Monitor,2,12000,24000,South,Wholesale,Net Banking
+ORD0901,2025-12-16,Mobile,5,25000,125000,West,Wholesale,Card
+ORD0902,2025-06-15,Monitor,3,12000,36000,West,Wholesale,Cash
+ORD0903,2025-09-25,Laptop,1,55000,55000,South,Retail,Card
+ORD0904,2025-04-14,Mobile,1,25000,25000,South,Corporate,Card
+ORD0905,2025-10-20,Laptop,1,55000,55000,West,Wholesale,Net Banking
+ORD0906,2025-12-26,Monitor,5,12000,60000,East,Retail,Cash
+ORD0907,2025-02-06,Mobile,5,25000,125000,South,Retail,Net Banking
+ORD0908,2025-11-24,Laptop,4,55000,220000,South,Corporate,Net Banking
+ORD0909,2025-11-12,Headphones,1,2000,2000,East,Wholesale,UPI
+ORD0910,2025-02-09,Laptop,3,55000,165000,North,Wholesale,UPI
+ORD0911,2025-09-30,Laptop,2,55000,110000,West,Retail,Card
+ORD0912,2025-10-19,Monitor,2,12000,24000,North,Wholesale,Net Banking
+ORD0913,2025-07-03,Laptop,5,55000,275000,West,Wholesale,Net Banking
+ORD0914,2025-04-03,Laptop,2,55000,110000,West,Wholesale,Cash
+ORD0915,2025-11-04,Mobile,5,25000,125000,West,Corporate,Cash
+ORD0916,2025-07-10,Monitor,3,12000,36000,West,Wholesale,Net Banking
+ORD0917,2025-05-04,Headphones,5,2000,10000,North,Corporate,Cash
+ORD0918,2025-08-18,Headphones,4,2000,8000,West,Retail,UPI
+ORD0919,2025-01-09,Headphones,5,2000,10000,North,Corporate,UPI
+ORD0920,2025-04-20,Headphones,2,2000,4000,East,Retail,Cash
+ORD0921,2025-10-12,Monitor,5,12000,60000,North,Retail,UPI
+ORD0922,2025-03-21,Keyboard,3,1500,4500,North,Corporate,Cash
+ORD0923,2025-04-30,Monitor,2,12000,24000,East,Corporate,UPI
+ORD0924,2025-10-19,Monitor,4,12000,48000,North,Wholesale,UPI
+ORD0925,2025-03-30,Headphones,4,2000,8000,West,Wholesale,UPI
+ORD0926,2025-01-20,Monitor,3,12000,36000,West,Retail,UPI
+ORD0927,2025-08-11,Headphones,3,2000,6000,West,Retail,Card
+ORD0928,2025-11-21,Monitor,1,12000,12000,West,Retail,Cash
+ORD0929,2025-06-13,Monitor,1,12000,12000,North,Corporate,Card
+ORD0930,2025-12-11,Mobile,1,25000,25000,West,Corporate,UPI
+ORD0931,2025-05-29,Mobile,4,25000,100000,West,Retail,Card
+ORD0932,2025-09-01,Headphones,1,2000,2000,South,Wholesale,Net Banking
+ORD0933,2025-07-24,Headphones,1,2000,2000,West,Wholesale,Card
+ORD0934,2025-10-14,Mobile,4,25000,100000,North,Corporate,Net Banking
+ORD0935,2025-10-15,Monitor,2,12000,24000,North,Retail,UPI
+ORD0936,2025-06-15,Headphones,4,2000,8000,South,Retail,Net Banking
+ORD0937,2025-06-28,Keyboard,3,1500,4500,North,Corporate,Cash
+ORD0938,2025-06-06,Monitor,1,12000,12000,North,Corporate,Net Banking
+ORD0939,2025-08-14,Monitor,2,12000,24000,South,Retail,Card
+ORD0940,2025-02-13,Headphones,2,2000,4000,South,Wholesale,UPI
+ORD0941,2025-03-17,Mobile,5,25000,125000,East,Retail,Cash
+ORD0942,2025-08-19,Laptop,3,55000,165000,West,Retail,Cash
+ORD0943,2025-04-19,Mobile,5,25000,125000,North,Wholesale,Cash
+ORD0944,2025-11-15,Monitor,4,12000,48000,North,Wholesale,UPI
+ORD0945,2025-12-06,Keyboard,5,1500,7500,South,Corporate,Card
+ORD0946,2025-04-13,Laptop,3,55000,165000,East,Retail,Net Banking
+ORD0947,2025-07-18,Laptop,1,55000,55000,East,Wholesale,Cash
+ORD0948,2025-05-30,Laptop,1,55000,55000,West,Retail,Net Banking
+ORD0949,2025-06-11,Monitor,1,12000,12000,West,Wholesale,UPI
+ORD0950,2025-09-14,Mobile,2,25000,50000,West,Wholesale,UPI
+ORD0951,2025-09-29,Laptop,2,55000,110000,East,Corporate,Net Banking
+ORD0952,2025-01-10,Keyboard,2,1500,3000,East,Wholesale,Cash
+ORD0953,2025-05-01,Headphones,3,2000,6000,East,Retail,Cash
+ORD0954,2025-10-12,Keyboard,1,1500,1500,East,Retail,Card
+ORD0955,2025-12-03,Headphones,4,2000,8000,North,Retail,Net Banking
+ORD0956,2025-11-17,Monitor,5,12000,60000,North,Corporate,Card
+ORD0957,2025-08-07,Monitor,2,12000,24000,East,Wholesale,Cash
+ORD0958,2025-03-09,Keyboard,5,1500,7500,North,Wholesale,Card
+ORD0959,2025-12-17,Monitor,5,12000,60000,North,Retail,Cash
+ORD0960,2025-08-09,Monitor,2,12000,24000,North,Wholesale,Card
+ORD0961,2025-10-13,Headphones,1,2000,2000,South,Retail,Cash
+ORD0962,2025-06-13,Mobile,1,25000,25000,West,Corporate,Cash
+ORD0963,2025-03-19,Keyboard,3,1500,4500,North,Retail,Card
+ORD0964,2025-11-10,Mobile,1,25000,25000,East,Wholesale,Card
+ORD0965,2025-04-29,Monitor,2,12000,24000,South,Corporate,UPI
+ORD0966,2025-09-15,Keyboard,2,1500,3000,West,Wholesale,Cash
+ORD0967,2025-09-09,Mobile,4,25000,100000,West,Retail,Card
+ORD0968,2025-01-17,Mobile,2,25000,50000,West,Retail,Cash
+ORD0969,2025-12-10,Keyboard,2,1500,3000,North,Retail,UPI
+ORD0970,2025-11-12,Mobile,4,25000,100000,West,Wholesale,Cash
+ORD0971,2025-08-07,Keyboard,2,1500,3000,West,Retail,Net Banking
+ORD0972,2025-11-10,Headphones,4,2000,8000,South,Wholesale,UPI
+ORD0973,2025-01-22,Keyboard,4,1500,6000,North,Wholesale,Net Banking
+ORD0974,2025-07-18,Laptop,5,55000,275000,South,Retail,Cash
+ORD0975,2025-06-05,Keyboard,4,1500,6000,East,Corporate,Card
+ORD0976,2025-11-10,Keyboard,3,1500,4500,South,Wholesale,Card
+ORD0977,2025-02-16,Keyboard,4,1500,6000,South,Retail,Card
+ORD0978,2025-06-15,Keyboard,4,1500,6000,West,Retail,Card
+ORD0979,2025-12-31,Keyboard,5,1500,7500,North,Corporate,UPI
+ORD0980,2025-12-21,Headphones,3,2000,6000,North,Wholesale,UPI
+ORD0981,2025-12-28,Laptop,1,55000,55000,West,Wholesale,Cash
+ORD0982,2025-12-29,Laptop,5,55000,275000,West,Wholesale,Card
+ORD0983,2025-07-14,Keyboard,5,1500,7500,South,Retail,Cash
+ORD0984,2025-03-25,Monitor,2,12000,24000,North,Retail,UPI
+ORD0985,2025-06-08,Keyboard,3,1500,4500,West,Corporate,Card
+ORD0986,2025-04-14,Laptop,2,55000,110000,South,Wholesale,Cash
+ORD0987,2025-09-12,Laptop,4,55000,220000,West,Wholesale,UPI
+ORD0988,2025-05-02,Monitor,4,12000,48000,North,Wholesale,Net Banking
+ORD0989,2025-08-15,Keyboard,4,1500,6000,South,Wholesale,UPI
+ORD0990,2025-05-23,Mobile,5,25000,125000,North,Retail,Card
+ORD0991,2025-12-01,Mobile,1,25000,25000,East,Retail,Card
+ORD0992,2025-11-05,Laptop,5,55000,275000,East,Corporate,UPI
+ORD0993,2025-08-02,Laptop,1,55000,55000,North,Retail,Cash
+ORD0994,2025-10-21,Monitor,5,12000,60000,North,Corporate,Cash
+ORD0995,2025-06-03,Laptop,1,55000,55000,East,Corporate,Net Banking
+ORD0996,2025-10-09,Laptop,4,55000,220000,South,Corporate,Net Banking
+ORD0997,2025-12-22,Mobile,1,25000,25000,East,Corporate,Net Banking
+ORD0998,2025-12-23,Monitor,2,12000,24000,North,Wholesale,UPI
+ORD0999,2025-11-19,Laptop,5,55000,275000,South,Corporate,Cash
+ORD1000,2025-06-12,Keyboard,5,1500,7500,East,Wholesale,Cash
